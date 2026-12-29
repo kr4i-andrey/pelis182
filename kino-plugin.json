@@ -1,13 +1,13 @@
 {
-  "id": "pelis182",
+  "id": "pelis-182",
   "name": "Pelis182",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "apiVersion": 20,
   "entry": "plugin.js",
   "icon": "icon.png",
   "description": "Películas y series de Pelis182: buscador, categorías, episodios, descargas y tu propia pantalla con compartir en Kino Social.",
   "author": "YxhelZvl",
-  "homepage": "https://github.com/YxhelZvl/pelis182-plugin",
+  "homepage": "https://github.com/kr4i-andrey/pelis182",
   "hosts": [
     "pelis182.net",
     "paulinito.com"
